@@ -1,0 +1,25 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Main from '../components/Main.astro';
+import Footer from '../components/Footer.astro';
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title} | EWU</title>
+		<script></script>
+	</head>
+	<body class="min-h-screen flex flex-col bg-white text-neutral-900">
+  <Header />
+  <Main>
+    <slot />
+  </Main>
+  <Footer />
+</body>
+</html>
